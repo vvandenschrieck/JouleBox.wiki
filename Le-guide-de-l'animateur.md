@@ -106,7 +106,7 @@ Les enfants vont logiquement proposer de la recharger.  Comment procéder, sacha
   * Tip : faire monter l’instituteur sur le vélo peut être très sympa, s'il est d'accord ! 
 • Une fois la batterie rechargée, rallumer les appareils (par ex : faire chauffer l’eau pour un thé), et leur montrer que tous leurs efforts réunis sont vite consommés ! 
 
-## 5.6. Les cartes "Joule Box" 
+## 5.6. Les cartes "Joule Box" [10 minutes]
 
 Une fois que les enfants ont tous pu essayer le vélo et recharger la batterie, on peut leur proposer une seconde activité en utilisant les cartes « Joule Box ».  
 Ces cartes reprennent un ensemble d’appareils électriques de la vie quotidienne au recto, et, au verso, reprennent le nombre de cyclistes (enfants) nécessaire pour les faire fonctionner.
@@ -130,7 +130,7 @@ Ces cartes reprennent un ensemble d’appareils électriques de la vie quotidien
     - ... 
 
 
-## 5.7. Conclusion de l’animation
+## 5.7. Conclusion de l’animation [5 minutes] 
 
 Terminer l’animation en reprenant rapidement les concepts vus, illustrés sur la carte souvenir :
  
