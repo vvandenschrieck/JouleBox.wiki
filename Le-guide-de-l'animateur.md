@@ -44,28 +44,28 @@ Par exemple :
 
 * Afin d’illustrer les concepts de puissance et énergie et d’aider à la compréhension, l’utilisation d’une fontaine à eau telle qu’illustré ci-dessous est intéressante.  
 
-![image](https://github.com/vvandenschrieck/JouleBox/assets/1985444/2a0c0756-eb47-44fa-b6ea-792796e69b42)
+<img src="https://github.com/vvandenschrieck/JouleBox/assets/1985444/2a0c0756-eb47-44fa-b6ea-792796e69b42" width=200 />
 
 * Cartes Joule Box : pour poursuivre la discussion concernant les puissances consommées par les appareils du quotidien. 
 
-![IMG_4225 - Moyenne](https://github.com/vvandenschrieck/JouleBox/assets/1985444/bfe2ba4b-c324-462e-85f6-903166aac0e1)
+<img src="https://github.com/vvandenschrieck/JouleBox/assets/1985444/bfe2ba4b-c324-462e-85f6-903166aac0e1" width=200 />
 
 
 # 5. Déroulé
 
 ## 5.1. Installation
-• Installer le matériel dans une pièce.  
+- Installer le matériel dans une pièce.  
    - Disposer les appareils consommateurs d’électricité 
    - Préparer la Joule Box sur une table, éventuellement dissimulée sous un drap dans un premier temps
-•  Eteindre les lumières, se placer dans un coin sombre. 
+-  Eteindre les lumières, se placer dans un coin sombre. 
 
 ## 5.2. Mise en situation [5 minutes] 
-• Raconter l'histoire / mettre en place le jeu de rôle : 
+- Raconter l'histoire / mettre en place le jeu de rôle : 
 
-**_C'est l'hiver, il fait noir et froid, et un orage a éclaté et a fait sauter les plombs_** 
+**_C'est l'hiver, il fait noir et froid dehors.  Un orage éclate et fait sauter les plombs : plus rien ne fonctionne... _** 
 (à adapter à la saison et à l’environnement) 
 
-• Interroger les enfants : quels sont les impacts sur notre quotidien ?  Qu’est ce qu’on ne peut plus faire en cas de panne d'électricité ?  
+- Interroger les enfants : quels sont les impacts sur notre quotidien ?  Qu’est ce qu’on ne peut plus faire en cas de panne d'électricité ?  
 Leur faire aborder les aspects de nos vies qui dépendent de l’énergie électrique : chauffage, alimentation, scolarité, loisirs, transports, …
 
 ## 5.3. Découverte de la Joule Box [5 minutes] 
@@ -82,9 +82,9 @@ Annoncer qu’on a une solution de secours : la « Joule Box » !
 
 Brancher une lampe, un téléphone, un radiateur ... 
 
-• Observer la vitesse de décroissance de la jauge de batterie
-• Comparer les différents appareils
-• Introduire la notion de **puissance consommée** 
+- Observer la vitesse de décroissance de la jauge de batterie
+- Comparer les différents appareils
+- Introduire la notion de **puissance consommée** 
   * C’est la consommation d’énergie par unité de temps.  On la mesure en Watts. 
   * Faire l’analogie avec la fontaine à eau : le réservoir d’eau est similaire une batterie, qui, elle, est en fait un réservoir d’énergie.  Lorsqu’on ouvre un peu le robinet, la fontaine se vide doucement.  Lorsqu’on branche un appareil de faible consommation, la batterie se vide aussi doucement.  Au plus le robinet est ouvert, au plus le réservoir d’eau se vide : c’est la même chose avec la batterie.  
   * Faire le lien entre la jauge de la batterie, qui est mesurée en Watts-heure, et la puissance consommée, en Watts.  
@@ -96,15 +96,15 @@ Au bout d’un certain nombre de manipulations, la batterie se vide.  Conséquen
   
 Les enfants vont logiquement proposer de la recharger.  Comment procéder, sachant que l’électricité du "réseau" n’est pas encore rétablie ?  
 
-• Animer la discussion sur les modes de production d’énergie.  Les amener à observer qu’à part dans le cas du photovoltaïque, la production d’électricité nécessite de « faire tourner quelque chose » .  Proposer d’essayer d’en produire en utilisant le pédalier d’un vélo.  
-• Amener le vélo et le connecter au « Tacx » . Proposer à un premier élève de s’y installer.  
+- Animer la discussion sur les modes de production d’énergie.  Les amener à observer qu’à part dans le cas du photovoltaïque, la production d’électricité nécessite de « faire tourner quelque chose » .  Proposer d’essayer d’en produire en utilisant le pédalier d’un vélo.  
+- Amener le vélo et le connecter au « Tacx » . Proposer à un premier élève de s’y installer.  
   * Observer la jauge de la batterie qui remonte
   * Comparer les indicateurs de puissance consommée / produite
   * Notez le pic de puissance produite par l’enfant, et sa production d’électricité en termes de « Wh » 
-• Laisser les enfants utiliser le vélo chacun à son tour pendant quelques minutes, noter les records de puissance et l’énergie accumulée par la classe
+- Laisser les enfants utiliser le vélo chacun à son tour pendant quelques minutes, noter les records de puissance et l’énergie accumulée par la classe
   * Distribuer une carte souvenir à chaque enfant avec ses résultats
   * Tip : faire monter l’instituteur sur le vélo peut être très sympa, s'il est d'accord ! 
-• Une fois la batterie rechargée, rallumer les appareils (par ex : faire chauffer l’eau pour un thé), et leur montrer que tous leurs efforts réunis sont vite consommés ! 
+- Une fois la batterie rechargée, rallumer les appareils (par ex : faire chauffer l’eau pour un thé), et leur montrer que tous leurs efforts réunis sont vite consommés ! 
 
 ## 5.6. Les cartes "Joule Box" [10 minutes]
 
@@ -112,21 +112,21 @@ Une fois que les enfants ont tous pu essayer le vélo et recharger la batterie, 
 Ces cartes reprennent un ensemble d’appareils électriques de la vie quotidienne au recto, et, au verso, reprennent le nombre de cyclistes (enfants) nécessaire pour les faire fonctionner.
 
  
-![IMG_4226 - Moyenne](https://github.com/vvandenschrieck/JouleBox/assets/1985444/c7aa7db3-803f-47e3-a818-bb48cc9b629f)
+<img src="https://github.com/vvandenschrieck/JouleBox/assets/1985444/c7aa7db3-803f-47e3-a818-bb48cc9b629f" width=300 />
 
 
-•  Distribuer une carte à chaque enfant, en lui demandant de ne pas regarder le verso. 
-•  Leur proposer de classer leurs cartes sur le sol, en mettant à gauche les appareils les moins consommateurs et à droite, ceux qui consomment le plus. 
-•  Retourner ensuite les cartes et vérifier si le classement est correct.  
-•  Discuter avec eux des résultats.  
+-  Distribuer une carte à chaque enfant, en lui demandant de ne pas regarder le verso. 
+-  Leur proposer de classer leurs cartes sur le sol, en mettant à gauche les appareils les moins consommateurs et à droite, ceux qui consomment le plus. 
+-  Retourner ensuite les cartes et vérifier si le classement est correct.  
+-  Discuter avec eux des résultats.  
   * Montrer que les appareils « qui chauffent » nécessitent énormément d’énergie
   * Réfléchir sur le nombre de cyclistes nécessaire (et pendant combien de temps) pour chaque usage !  Ex : pour faire cuire des pâtes
-• Réfléchir aux enjeux des économies d’énergie
+- Réfléchir aux enjeux des économies d’énergie
   * Impact sur le portefeuille ? Impact sur la planète ? 
-  * Comment réduire simplement sa consommation ? 
+  * Comment réduire simplement sa consommation ?
     - Prendre des douches courtes plutôt que des bains
-   - Diminuer le chauffage et metter un pull
-   - Prendre le vélo plutôt que la voiture
+    - Diminuer le chauffage et metter un pull
+    - Prendre le vélo plutôt que la voiture
     - ... 
 
 
