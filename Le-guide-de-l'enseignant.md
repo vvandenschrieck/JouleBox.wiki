@@ -17,9 +17,11 @@ Vous êtes enseignant, et vous avez vécu l'animation "Joule Box" avec vos élè
   - Explorer les modes de production électrique : énergies fossiles, éolien, photovoltaïque, ... 
 
 # Mathématique : Quelques problèmes de calcul. 
+
   - Combien de temps faut-il pédaler à une puissance de 100W pour remplir une Joule Box de 1000Wh? 
   - De combien de Joule Boxes chargées avons-nous besoin pour faire cuire des spaghettis sur une taque de cuisson de 2000W, sachant que l'eau met 10 minutes à bouillir et que la cuisson des spaghettis prend 8 minutes ?
   - Combien de cyclistes pédalant en même temps à une puissance de 50W chacun sont nécessaires pour faire chauffer un radiant à 1000 W? 
+  - Calculer le coût annuel de la consommation d'un appareil électrique de consommation courante (cfr activité 5 "des appareils mangeurs d'électricité" du Cahier de l'Energie - guide du professeur p.95)
 
 
 # Ressources
