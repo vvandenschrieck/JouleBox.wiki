@@ -106,7 +106,7 @@ Les enfants vont logiquement proposer de la recharger.  Comment procéder, sacha
   * Tip : faire monter l’instituteur sur le vélo peut être très sympa, s'il est d'accord ! 
 - Une fois la batterie rechargée, rallumer les appareils (par ex : faire chauffer l’eau pour un thé), et leur montrer que tous leurs efforts réunis sont vite consommés ! 
 
-## 5.6. Les cartes "Joule Box" [10 minutes]
+## 5.6. Les cartes "Joule Box" [5 minutes]
 
 Une fois que les enfants ont tous pu essayer le vélo et recharger la batterie, on peut leur proposer une seconde activité en utilisant les cartes « Joule Box ».  
 Ces cartes reprennent un ensemble d’appareils électriques de la vie quotidienne au recto, et, au verso, reprennent le nombre de cyclistes (enfants) nécessaire pour les faire fonctionner.
@@ -116,7 +116,7 @@ Ces cartes reprennent un ensemble d’appareils électriques de la vie quotidien
 
 
 -  Distribuer une carte à chaque enfant, en lui demandant de ne pas regarder le verso. 
--  Leur proposer de classer leurs cartes sur le sol, en mettant à gauche les appareils les moins consommateurs et à droite, ceux qui consomment le plus. 
+-  Leur proposer de classer leurs cartes sur le sol, en mettant à gauche les appareils les moins consommateurs et à droite, ceux qui consomment le plus (similaire au jeu "Timeline")
 -  Retourner ensuite les cartes et vérifier si le classement est correct.  
 -  Discuter avec eux des résultats.  
   * Montrer que les appareils « qui chauffent » nécessitent énormément d’énergie
