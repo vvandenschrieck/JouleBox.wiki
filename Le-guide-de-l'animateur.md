@@ -95,7 +95,7 @@ Annoncer qu’on a une solution de secours : la « Joule Box » !
 
 ## 5.4. Tester la batterie en mode consommation [10 minutes]
 
-Brancher une lampe, un téléphone, un radiateur ... 
+Sur la face latérale de la Joule Box, brancher une lampe, un téléphone, un radiateur ... 
 
 - Observer la vitesse de décroissance de la jauge de batterie
 - Comparer les différents appareils
