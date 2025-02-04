@@ -35,9 +35,12 @@ Elle doit être branchée au secteur, mais il est important que le câble d’al
   <img src="https://github.com/vvandenschrieck/JouleBox/blob/main/Images/tacx_ferm%C3%A9.jpg" width="200" /> 
 </p>
 
-
-
   * Relever le rouleau pour appliquer une résistance à la roue
+
+<p float="left">
+  <img src="https://github.com/vvandenschrieck/JouleBox/blob/main/Images/tacx_roue_ouvert.jpg" width="200" />
+  <img src="https://github.com/vvandenschrieck/JouleBox/blob/main/Images/tacx_roue_ferm%C3%A9.jpg" width="200" /> 
+</p>
 
 ## 3.3. Consommation d'énergie
 
