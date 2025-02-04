@@ -22,7 +22,7 @@ Elle doit être branchée au secteur, mais il est important que le câble d’al
 * Le rouleau « Tacx » :  
   * Connecter le câble du vélo à la Joule Box 
 
-![](https://github.com/vvandenschrieck/JouleBox/blob/main/Images/connection_JB_v%C3%A9lo.jpg =100x20)
+<img src="https://github.com/vvandenschrieck/JouleBox/blob/main/Images/connection_JB_v%C3%A9lo.jpg" width=200 />
 
 
 * Un vélo de taille adaptée au public visé.  
