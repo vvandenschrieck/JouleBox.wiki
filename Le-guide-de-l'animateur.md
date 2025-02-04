@@ -12,7 +12,8 @@ Bien que l’animation ait été testée par un duo d’animateurs, elle peut pr
 
 ## 3.1. Joule Box
 
-![JB](https://github.com/user-attachments/assets/b9a4d074-d9ac-47f6-918a-aeffc6f77c60)
+
+<img src="https://github.com/vvandenschrieck/JouleBox/blob/main/Images/face_avant.png" width=500 />
 
 
 Elle doit être branchée au secteur, mais il est important que le câble d’alimentation soit le plus discret possible pour donner l’illusion qu’il s’agit d’une vraie batterie.  
@@ -22,8 +23,7 @@ Elle doit être branchée au secteur, mais il est important que le câble d’al
 * Le rouleau « Tacx » :  
   * Connecter le câble du vélo à la Joule Box 
 
-<img src="https://github.com/vvandenschrieck/JouleBox/blob/main/Images/face_avant.png" width=500 />
-
+<img src="https://github.com/vvandenschrieck/JouleBox/blob/main/Images/connection_JB_v%C3%A9lo.jpg" width=200 />
 
 
 * Un vélo de taille adaptée au public visé.  
