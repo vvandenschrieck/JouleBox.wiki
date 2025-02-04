@@ -20,7 +20,10 @@ Elle doit être branchée au secteur, mais il est important que le câble d’al
 ## 3.2. Production d'énergie
 
 * Le rouleau « Tacx » :  
-  * Connecter le câble de collecte de données à la Joule Box
+  * Connecter le câble du vélo à la Joule Box 
+
+![](https://github.com/vvandenschrieck/JouleBox/blob/main/Images/connection_JB_v%C3%A9lo.jpg)
+
 
 * Un vélo de taille adaptée au public visé.  
   Ne pas l’installer dès le début, mais le stocker à l’abri du regard des enfants.  
