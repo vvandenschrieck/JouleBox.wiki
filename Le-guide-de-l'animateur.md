@@ -29,6 +29,14 @@ Elle doit être branchée au secteur, mais il est important que le câble d’al
 * Un vélo de taille adaptée au public visé.  
   Ne pas l’installer dès le début, mais le stocker à l’abri du regard des enfants.  
   * Fixer la roue arrière au Tacx 
+
+<p float="left">
+  <img src="https://github.com/vvandenschrieck/JouleBox/blob/main/Images/tacx_ouvert.jpg" width="100" />
+  <img src="https://github.com/vvandenschrieck/JouleBox/blob/main/Images/tacx_roue_ferm%C3%A9.jpg" width="100" /> 
+</p>
+
+
+
   * Relever le rouleau pour appliquer une résistance à la roue
 
 ## 3.3. Consommation d'énergie
