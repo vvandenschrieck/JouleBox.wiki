@@ -31,8 +31,8 @@ Elle doit être branchée au secteur, mais il est important que le câble d’al
   * Fixer la roue arrière au Tacx 
 
 <p float="left">
-  <img src="https://github.com/vvandenschrieck/JouleBox/blob/main/Images/tacx_ouvert.jpg" width="100" />
-  <img src="https://github.com/vvandenschrieck/JouleBox/blob/main/Images/tacx_roue_ferm%C3%A9.jpg" width="100" /> 
+  <img src="https://github.com/vvandenschrieck/JouleBox/blob/main/Images/tacx_ouvert.jpg" width="200" />
+  <img src="https://github.com/vvandenschrieck/JouleBox/blob/main/Images/tacx_ferm%C3%A9.jpg" width="200" /> 
 </p>
 
 
