@@ -77,7 +77,7 @@ Par exemple :
 ## 5.2. Mise en situation [5 minutes] 
 - Raconter l'histoire / mettre en place le jeu de rôle : 
 
-**_C'est l'hiver, il fait noir et froid dehors.  Un orage éclate et fait sauter les plombs : plus rien ne fonctionne... _** 
+**C'est l'hiver, il fait noir et froid dehors.  Un orage éclate et fait sauter les plombs : plus rien ne fonctionne...** 
 (à adapter à la saison et à l’environnement) 
 
 - Interroger les enfants : quels sont les impacts sur notre quotidien ?  Qu’est ce qu’on ne peut plus faire en cas de panne d'électricité ?  
