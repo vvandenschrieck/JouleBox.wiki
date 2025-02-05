@@ -20,6 +20,7 @@ Elle doit être branchée au secteur, mais il est important que le câble d’al
 
 ## 3.2. Production d'énergie
 
+La production d'énergie est illustrée par un vélo sur un "home trainer".  Pour un meilleur effet, le système peut être dissimulé (caché ou entreposé dans une autre pièce) jusqu'à son utilisation (voir titre 5.5 ci-dessous).
 * Le rouleau « Tacx » :  
   * Connecter le câble du vélo à la Joule Box 
 
@@ -27,7 +28,7 @@ Elle doit être branchée au secteur, mais il est important que le câble d’al
 
 
 * Un vélo de taille adaptée au public visé.  
-  Ne pas l’installer dès le début, mais le stocker à l’abri du regard des enfants.  
+   
   * Fixer la roue arrière au Tacx 
 
 <p float="left">
